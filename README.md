@@ -6,7 +6,6 @@ This module operates entirely on buffers and is implemented as a Transform strea
 
 Supported Node versions: 0.10 through latest/8.x
 
-[![Build Status](https://travis-ci.org/myndzi/binary-split-streams2.svg?branch=master)](https://travis-ci.org/myndzi/binary-split-streams2)
 
 # Usage
 

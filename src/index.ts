@@ -1,3 +1,4 @@
+import { EOL } from 'node:os';
 import { Transform } from 'node:stream';
 
 // import Debug from 'debug';
@@ -130,7 +131,7 @@ export function split(splitter?: string | Buffer | SplitOpts, opts?: SplitOpts):
   } else if (typeof splitter === 'string') {
     _splitter = Buffer.from(splitter);
   } else if (splitter === void 0) {
-    _splitter = Buffer.from(require('os').EOL);
+    _splitter = Buffer.from(EOL);
   }
 
   if (!Buffer.isBuffer(_splitter)) {

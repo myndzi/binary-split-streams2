@@ -1,3 +1,4 @@
+import { describe, it, test, expect } from 'vitest';
 import { PassThrough } from 'node:stream';
 import { EOL } from 'node:os';
 
