@@ -2,7 +2,7 @@
   "name": "binary-split-streams2",
   "author": "Kris Reeves",
   "license": "ISC",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Fast, buffer-based stream splitter supporting both push and pull streams",
   "repository": {
     "type": "git",
